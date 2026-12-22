@@ -3,7 +3,7 @@
 .landing-main{background:linear-gradient(180deg,#f0f3fb 0%,#f9f8fc 60%,#fff 100%);padding-bottom:26px}
 .landing-icon{width:24px;height:24px;display:inline-block;vertical-align:middle;flex:none}
 .landing-hero{min-height:310px}
-.landing-hero .hero-photo{inset:0 0 0 48%;background:#d7d5dc var(--landing-photo) center center/cover no-repeat}
+.landing-hero .hero-photo{inset:0 0 0 48%;background-color:#d7d5dc;background-position:center center;background-size:cover;background-repeat:no-repeat}
 .landing-hero::before{inset:-70% 39% -52% -23%;background:linear-gradient(145deg,#425cdb,#8521ca 64%,#c446dc);transform:rotate(-8deg)}
 .landing-hero::after{inset:-70% 42% -54% -23%;background:radial-gradient(ellipse at 15% 70%,#155791 0%,#10244f 36%,#10163f 76%);transform:rotate(-8deg)}
 .landing-hero .hero-inner{padding:28px 0 87px}
