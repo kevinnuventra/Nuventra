@@ -97,7 +97,7 @@ a.landing-mini:hover{border-color:#c7a1e5;background:#faf6ff}
 .contact-help{margin-top:20px;padding-top:16px;border-top:1px solid #e6dff0}
 .contact-help h3{font-size:21px;margin-bottom:6px}
 .text-link{color:#6327b3;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-.page-preview .landing-hero{min-height:290px}
+.page-landing .landing-hero{min-height:290px}
 .page-benefits-design .landing-hero .hero-inner,.page-faqs-design .landing-hero .hero-inner{padding-bottom:35px}
 .page-benefits-design .landing-hero .hero-photo{background-position:65% 50%}
 .preview-toolbar{background:#f3edff;color:#30166c;border-bottom:1px solid #d9caef;padding:9px 0;position:relative;z-index:25}
@@ -106,9 +106,9 @@ a.landing-mini:hover{border-color:#c7a1e5;background:#faf6ff}
 .preview-toolbar nav{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
 .preview-toolbar nav a{font-size:13px;font-weight:bold;padding:5px 12px;border-radius:999px;color:#532597;background:white;border:1px solid #d9bee9}
 .preview-toolbar nav a[aria-current]{color:white;background:#6429b3;border-color:#6429b3}
-.page-complaints .footer,.page-preview .footer{background:linear-gradient(135deg,#101c4e,#0c1338)}
-.page-complaints .footer::before,.page-preview .footer::before{width:74%;height:160px;left:-30%;bottom:-130px;transform:rotate(8deg);background:linear-gradient(90deg,#3b2079,#c02be3)}
-.page-complaints .footer::after,.page-preview .footer::after{width:65%;height:145px;right:-22%;bottom:-118px;background:linear-gradient(90deg,#462497,#8c2bd0)}
+.page-complaints .footer,.page-landing .footer{background:linear-gradient(135deg,#101c4e,#0c1338)}
+.page-complaints .footer::before,.page-landing .footer::before{width:74%;height:160px;left:-30%;bottom:-130px;transform:rotate(8deg);background:linear-gradient(90deg,#3b2079,#c02be3)}
+.page-complaints .footer::after,.page-landing .footer::after{width:65%;height:145px;right:-22%;bottom:-118px;background:linear-gradient(90deg,#462497,#8c2bd0)}
 @media(max-width:1050px){
  .landing-hero .hero-content{max-width:64%}
  .landing-hero::before{right:31%}.landing-hero::after{right:34%}
@@ -126,7 +126,7 @@ a.landing-mini:hover{border-color:#c7a1e5;background:#faf6ff}
 }
 @media(max-width:680px){
  .landing-main{padding-bottom:20px}
- .landing-hero,.page-preview .landing-hero{min-height:0}
+ .landing-hero,.page-landing .landing-hero{min-height:0}
  .landing-hero .hero-photo{inset:auto;height:200px}
  .landing-hero .hero-inner{padding:23px 0 55px}
  .landing-hero .hero-content{max-width:none}
