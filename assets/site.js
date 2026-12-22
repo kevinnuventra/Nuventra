@@ -23,5 +23,5 @@
     if (support?.open && !support.contains(event.target)) support.open = false;
   });
   menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
-  window.matchMedia('(min-width: 1051px)').addEventListener('change', closeMenu);
+  window.matchMedia('(min-width: 1151px)').addEventListener('change', closeMenu);
 })();
